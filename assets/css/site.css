@@ -60,7 +60,9 @@ p { margin: 0 0 1.1em; }
 .site-header.is-scrolled { box-shadow: 0 1px 0 rgba(30, 61, 52, .08), 0 6px 20px -12px rgba(18, 40, 34, .35); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); }
 .brand img { height: 50px; width: auto; }
-.nav { display: flex; gap: 28px; align-items: center; }
+.nav { display: flex; gap: 24px; align-items: center; }
+.nav a { white-space: nowrap; }
+.site-header .brand { flex-shrink: 0; }
 .nav a {
   font-size: .86rem; letter-spacing: .06em; text-decoration: none; color: var(--ink);
   padding: 6px 0; border-bottom: 1px solid transparent;
@@ -74,7 +76,7 @@ p { margin: 0 0 1.1em; }
 .nav-toggle[aria-expanded="true"] .i-mid { opacity: 0; }
 .nav-toggle[aria-expanded="true"] .i-bot { transform: translateY(-5px) rotate(-45deg); }
 
-@media (max-width: 1000px) {
+@media (max-width: 1180px) {
   .nav-toggle { display: block; }
   .site-header { --header-h: 64px; }
   /* Menu drops down out of the header and goes back up the same way */
@@ -278,3 +280,18 @@ a:focus-visible, button:focus-visible, .btn:focus-visible, .nav-toggle:focus-vis
   .btn-ghost, .on-dark .btn-ghost { border-width: 2px; }
   .hero .lede, .dark .lede, .site-footer { color: #fff; }
 }
+
+/* Land-to-Home: seven steps */
+.steps.seven { grid-template-columns: repeat(4, 1fr); row-gap: 32px; }
+@media (max-width: 960px) { .steps.seven { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .steps.seven { grid-template-columns: 1fr; } }
+/* FAQ */
+.faq-h { font-size: 1.6rem; margin: 48px 0 8px; }
+.faq-h:first-child { margin-top: 0; }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { cursor: pointer; list-style: none; padding: 18px 36px 18px 0; position: relative; font-family: var(--serif); font-size: 1.22rem; font-weight: 600; color: var(--green); }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 14px; font-family: var(--sans); font-size: 1.4rem; color: var(--gold); transition: transform .2s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { margin: 0 0 20px; }
+.faq summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }

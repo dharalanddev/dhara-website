@@ -6,8 +6,9 @@ Push to `main` → GitHub Actions mirrors the repo to MilesWeb `public_html` ove
 server are never touched.
 
 ## Pages
-index · dhara-model · upcoming-projects (waitlist form) · land-advisory · why-nilgiris ·
-about · contact (enquiry form) · privacy · thank-you · 404
+index · dhara-model · upcoming-projects (waitlist form) · land-to-home (turnkey homes, ~₹2–5 Cr clients) ·
+land-advisory (large holdings, 30–100+ ac) · why-nilgiris · about · partner (landowners / financing /
+professionals) · faq (FAQPage schema) · contact (enquiry form) · privacy · thank-you · 404
 
 Header and footer are repeated in every page — change all pages together.
 

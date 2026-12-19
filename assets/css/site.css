@@ -60,7 +60,7 @@ p { margin: 0 0 1.1em; }
 .site-header.is-scrolled { box-shadow: 0 1px 0 rgba(30, 61, 52, .08), 0 6px 20px -12px rgba(18, 40, 34, .35); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); }
 .brand img { height: 50px; width: auto; }
-.nav { display: flex; gap: 24px; align-items: center; }
+.nav { display: flex; gap: 30px; align-items: center; }
 .nav a { white-space: nowrap; }
 .site-header .brand { flex-shrink: 0; }
 .nav a {
@@ -76,7 +76,7 @@ p { margin: 0 0 1.1em; }
 .nav-toggle[aria-expanded="true"] .i-mid { opacity: 0; }
 .nav-toggle[aria-expanded="true"] .i-bot { transform: translateY(-5px) rotate(-45deg); }
 
-@media (max-width: 1180px) {
+@media (max-width: 1000px) {
   .nav-toggle { display: block; }
   .site-header { --header-h: 64px; }
   /* Menu drops down out of the header and goes back up the same way */
@@ -295,3 +295,15 @@ a:focus-visible, button:focus-visible, .btn:focus-visible, .nav-toggle:focus-vis
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq details p { margin: 0 0 20px; }
 .faq summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+/* ---- Header v2 (Dec 2026): 5 links + Contact; Contact button current state ---- */
+.site-header .wrap { gap: 40px; }
+.nav a.btn[aria-current="page"], .nav a.btn:hover { color: #fff; border-bottom-color: transparent; }
+.nav a.btn[aria-current="page"] { background: var(--green-deep); box-shadow: inset 0 -2px 0 var(--gold); }
+/* Contact page: compact hero so details and form show sooner */
+.page-hero.compact .wrap { padding-top: 64px; padding-bottom: 110px; }
+@media (max-width: 640px) { .page-hero.compact .wrap { padding-top: 44px; padding-bottom: 90px; } }
+#enquiry { scroll-margin-top: 96px; }
+/* Real photography (Unsplash licence: Gaurav Gupta, Vinod Parambeth) */
+.hero-photo { background-image: url("/assets/img/hero-coonoor-tea-mist-960.jpg"); background-position: center 40%; }
+@media (min-width: 961px) { .hero-photo { background-image: url("/assets/img/hero-coonoor-tea-mist.jpg"); } }

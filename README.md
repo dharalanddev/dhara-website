@@ -22,8 +22,10 @@ Header and footer are repeated in every page — change all pages together.
    Automation: workflow rule "Website lead alert" emails info@ (Company = "Website enquiry");
    webform acknowledgement sends template "Website enquiry acknowledgement" to the enquirer.
    NOTE: editing the webform in Zoho regenerates xnQsjsdp/xmIwtLD - re-copy them here.
-2. **Photos** — search for `PHOTO:` comments and `.hero-photo` in site.css. Real Nilgiris
-   photography only (see Dhara Website Blueprint §6).
+2. **Photos** — DONE 19 Dec 2026 with Unsplash-licence photos (free commercial use, no credit required):
+   hero `assets/img/hero-coonoor-tea-mist(-960).jpg` = Gaurav Gupta, Coonoor (unsplash.com/photos/dEEDhAWH95o);
+   home + About slots `assets/img/coonoor-tea-slopes.jpg` = Vinod Parambeth, Coonoor (unsplash.com/photos/FgT8P_XINfE).
+   Replace the About photo with a real photo of Ravi & Chanakya on site when available.
 3. **404 page** — `.htaccess` is not deployed (server-managed). Add `ErrorDocument 404 /404.html` to it once via mPanel File Manager.
 4. **WhatsApp** — intentionally hidden until the number is decided.
 

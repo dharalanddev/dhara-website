@@ -304,6 +304,23 @@ a:focus-visible, button:focus-visible, .btn:focus-visible, .nav-toggle:focus-vis
 .page-hero.compact .wrap { padding-top: 64px; padding-bottom: 110px; }
 @media (max-width: 640px) { .page-hero.compact .wrap { padding-top: 44px; padding-bottom: 90px; } }
 #enquiry { scroll-margin-top: 96px; }
-/* Real photography (Unsplash licence: Gaurav Gupta, Vinod Parambeth) */
-.hero-photo { background-image: url("/assets/img/hero-coonoor-tea-mist-960.jpg"); background-position: center 40%; }
-@media (min-width: 961px) { .hero-photo { background-image: url("/assets/img/hero-coonoor-tea-mist.jpg"); } }
+/* Per-page hero photography (Unsplash licence; credits in README). Pages without a ph-* class keep the plain green banner. */
+.hero-photo.ph-home      { background-image: url("/assets/img/hero-coonoor-tea-mist-960.jpg"); background-position: center 40%; }
+.hero-photo.ph-l2h       { background-image: url("/assets/img/hero-ooty-tea-cottage-960.jpg"); background-position: 70% 40%; }
+.hero-photo.ph-advisory  { background-image: url("/assets/img/hero-ooty-mountain-estate-960.jpg"); background-position: center 35%; }
+.hero-photo.ph-why       { background-image: url("/assets/img/hero-ooty-tea-lake-960.jpg"); background-position: center 45%; }
+.hero-photo.ph-upcoming  { background-image: url("/assets/img/hero-coonoor-tea-slopes-960.jpg"); background-position: center 45%; }
+@media (min-width: 961px) {
+  .hero-photo.ph-home     { background-image: url("/assets/img/hero-coonoor-tea-mist.jpg"); }
+  .hero-photo.ph-l2h      { background-image: url("/assets/img/hero-ooty-tea-cottage.jpg"); }
+  .hero-photo.ph-advisory { background-image: url("/assets/img/hero-ooty-mountain-estate.jpg"); }
+  .hero-photo.ph-why      { background-image: url("/assets/img/hero-ooty-tea-lake.jpg"); }
+  .hero-photo.ph-upcoming { background-image: url("/assets/img/hero-coonoor-tea-slopes.jpg"); }
+}
+/* Short, light page header for task pages (Contact, FAQ, Partner, Privacy) */
+.page-head { padding: 64px 0 8px; background: var(--paper); border-top: 1px solid var(--line); }
+.page-head h1 { color: var(--green); max-width: 16em; margin-bottom: .35em; }
+.page-head .lede { color: var(--muted); max-width: 40em; }
+.page-head .btn-row { margin-top: 22px; }
+.page-head + section { padding-top: 48px; }
+@media (max-width: 640px) { .page-head { padding: 40px 0 4px; } .page-head + section { padding-top: 32px; } }
